@@ -1,0 +1,6 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1797262461257,30,Вход в кинотеатр,200,OK,Thread Group 1-1,text,true,,5133,647,1,1,http://localhost:8000/client/hall.php,27,0,14
+1797262471965,17,Выбор фильма,200,OK,Thread Group 1-1,text,true,,5069,699,1,1,http://localhost:8000/client/hall.php,16,0,2
+1797262478753,15,Оплата места,200,OK,Thread Group 1-1,text,true,,5069,702,1,1,http://localhost:8000/client/payment.php,15,0,3
+1797262481844,7,Получение кода бронирования,200,OK,Thread Group 1-1,text,true,,338,712,1,1,http://localhost:8000/client/scripts/sale_save.php,7,0,0
+1797262461213,69,Кино,200,"Number of samples in transaction : 4, number of failing samples : 0",Thread Group 1-1,,true,,15609,2760,1,1,null,65,20571,19
